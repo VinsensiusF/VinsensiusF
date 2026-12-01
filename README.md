@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinsensius-ferdinando"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=fora-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid, Spain"/>
   <img src="https://img.shields.io/badge/Open_to-EU_|_US_|_Asia-238636?style=for-the-badge" alt="Open to EU, US, Asia"/>
 </p>
@@ -29,6 +29,8 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 </p>
 <p align="center">
   <a href="https://github.com/VinsensiusF/seelat-case-study"><img src="./card-seelat.svg" width="49%" alt="SEELAT: Combat Sports Platform"/></a>
+  <br/>
+  <sub>🔒 SEELAT's codebase is private. A code walkthrough is available on request for interviews.</sub>
 </p>
 
 | Project | Engineering Highlight | Result |
