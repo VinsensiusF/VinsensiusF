@@ -59,7 +59,9 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 </p>
 
 <p align="center">
-  <sub><a href="https://invique.co.id/">invique.co.id</a> &nbsp;|&nbsp; <a href="https://career.erajaya.com/">career.erajaya.com</a></sub>
+  <a href="https://invique.co.id/"><img src="https://img.shields.io/badge/Invique-Visit_Website-f778ba?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Invique website"/></a>
+  &nbsp;
+  <a href="https://career.erajaya.com/"><img src="https://img.shields.io/badge/Erajaya_Careers-Visit_Website-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Erajaya Careers website"/></a>
 </p>
 
 <br/>
