@@ -6,13 +6,14 @@
   <a href="https://www.linkedin.com/in/vinsensius-ferdinando"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid, Spain"/>
+  <img src="https://img.shields.io/badge/Open_to-EU_|_US_|_Asia-238636?style=for-the-badge" alt="Open to EU, US, Asia"/>
 </p>
 
 <br/>
 
 ## About
 
-Full-stack engineer and co-founder building **0-to-1 products and enterprise platforms**, now focused on **applied AI**, **cybersecurity** and **blockchain**. Open to Full-Stack and Product Engineering roles in Europe, the US and Asia.
+Full-stack software engineer and co-founder with experience delivering **0-to-1 products and enterprise platforms**, from a startup launch to an HR system used across a $3.8B retail group. I combine web architecture, databases and cloud infrastructure with **applied AI and machine learning**, with a growing focus on **cybersecurity and blockchain**.
 
 <br/>
 
@@ -27,47 +28,75 @@ Full-stack engineer and co-founder building **0-to-1 products and enterprise pla
   <a href="https://github.com/VinsensiusF/complaint-triage-copilot"><img src="./card-complaint.svg" width="49%" alt="Complaint Triage Copilot: Human-in-the-Loop NLP for Banking"/></a>
 </p>
 
+<details>
+<summary><b>Project highlights</b></summary>
+
+<br/>
+
+**TOKYO**: local LLM with tool calling for Calendar, Gmail and web search; voice in 3 languages; ~170 tests with CI.
+
+**AulaELE**: only open-ended tasks call the LLM, keeping per-learner cost near zero; WCAG 2.1 AA enforced in CI.
+
+**TableSense**: branch-to-HQ sync via transactional outbox; AI assistant with read-only tools; 135 automated tests.
+
+**Complaint Triage Copilot**: 85.8% routing accuracy, 88% of cases auto-routed, 78–81% of AI drafts sendable after light edits.
+
+</details>
+
 <br/>
 
 ## Experience
 
-| Role | Company | Highlight | Period |
-|:--|:--|:--|:--|
-| **Co-Founder & Lead Software Engineer** | [Invique](https://invique.co.id/) | Built the platform from zero to launch in 7 months | 2025 – 2026 |
-| **Full-Stack Developer Intern** | Erajaya Group | Delivered the group-wide [ATS](https://career.erajaya.com/), adopted by 100% of subsidiaries | 2024 |
-| **Full-Stack Developer** | Unimate.id | Built a full LMS in 6 months, 100% of milestones on time | 2024 |
+#### Co-Founder & Lead Software Engineer | [Invique](https://invique.co.id/)
+<sub>JUL 2025 – JAN 2026 &nbsp;|&nbsp; JAKARTA</sub>
+
+- Built the digital wedding invitation platform from zero to commercial launch in **7 months**
+- Designed APIs and schemas delivering invitations in **under one second** at peak load
+
+#### Full-Stack Developer Intern | Erajaya Group
+<sub>SEP 2024 – DEC 2024 &nbsp;|&nbsp; JAKARTA</sub>
+
+- Part of the team that delivered [Erajaya Careers](https://career.erajaya.com/), the group's Applicant Tracking System, in **4 months**
+- Adopted by **100% of subsidiaries**; restructured database schemas for stability
+
+#### Full-Stack Developer | Unimate.id
+<sub>JAN 2024 – JUL 2024 &nbsp;|&nbsp; JAKARTA</sub>
+
+- Built a full Learning Management System (commerce, live sessions, exams) in **6 months**
+- Ran bi-weekly Scrum sprints, meeting **100% of milestones** on schedule
 
 <br/>
 
 ## Research
 
-**Kubernetes Multi-Tenancy** (Universitas Indonesia, 2025): empirical study of tenant isolation in Kubernetes, submitted to IEEE TPDS. [Code](https://github.com/K8s-Multitenancy)
+**Kubernetes Multi-Tenancy** &nbsp;<sub>Universitas Indonesia, 2025</sub><br/>
+Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEEE TPDS** and used as the basis for follow-up PPM-framework studies.
+[HNC trial](https://github.com/K8s-Multitenancy/hierarchical-namespace-controller-trial) &nbsp;|&nbsp; [Workload app](https://github.com/K8s-Multitenancy/app)
 
 <br/>
 
 ## Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
+| | |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Web** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **AI / ML** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) |
+| **Cloud & DevOps** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 
 <br/>
 
 ## Education
 
-**MSc Computer Science & Business Technology**, IE University (2027)<br/>
-**BSc Information Systems**, Universitas Indonesia (2025)
+| | |
+|:--|:--|
+| **IE University** &nbsp;<sub>Madrid</sub><br/>MSc Computer Science & Business Technology<br/><sub>IE High Potential Student Award, IE Asia Pacific Scholarship</sub> | **2027** |
+| **Universitas Indonesia** &nbsp;<sub>Jakarta</sub><br/>BSc Information Systems | **2025** |
+| **Bangkit Academy** &nbsp;<sub>Google, GoTo, Traveloka</sub><br/>Cloud Computing path, 500+ hours | **2024** |
+
+<br/>
+
+<p align="center">
+  <sub>Indonesian (native) &nbsp;|&nbsp; English (proficient) &nbsp;|&nbsp; Spanish (basic)</sub>
+</p>
