@@ -143,8 +143,7 @@ A 5-step pipeline: TF-IDF + logistic regression routes to 6 product teams → Se
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VinsensiusF&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VinsensiusF&layout=compact&hide_border=true" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com?user=VinsensiusF&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
