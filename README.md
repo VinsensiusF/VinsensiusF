@@ -28,20 +28,12 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
   <a href="https://github.com/VinsensiusF/complaint-triage-copilot"><img src="./card-complaint.svg" width="49%" alt="Complaint Triage Copilot: Human-in-the-Loop NLP for Banking"/></a>
 </p>
 
-<details>
-<summary><b>Project highlights</b></summary>
-
-<br/>
-
-**TOKYO**: local LLM with tool calling for Calendar, Gmail and web search; voice in 3 languages; ~170 tests with CI.
-
-**AulaELE**: only open-ended tasks call the LLM, keeping per-learner cost near zero; WCAG 2.1 AA enforced in CI.
-
-**TableSense**: branch-to-HQ sync via transactional outbox; AI assistant with read-only tools; 135 automated tests.
-
-**Complaint Triage Copilot**: 85.8% routing accuracy, 88% of cases auto-routed, 78–81% of AI drafts sendable after light edits.
-
-</details>
+| Project | Engineering Highlight | Result |
+|:--|:--|:--|
+| [**TOKYO**](https://github.com/VinsensiusF/TOKYO) | Local LLM with tool calling for Calendar, Gmail and web | Voice in 3 languages, ~170 tests |
+| [**AulaELE**](https://github.com/VinsensiusF/aulaele-lingua-llm) | LLM called only for open-ended tasks | Near-zero cost per learner, WCAG 2.1 AA |
+| [**TableSense**](https://github.com/VinsensiusF/tablesense) | Branch-to-HQ sync via transactional outbox | Works offline, 135 tests |
+| [**Complaint Triage Copilot**](https://github.com/VinsensiusF/complaint-triage-copilot) | ML routing, RAG retrieval, LLM judge | 85.8% accuracy, 88% auto-routed |
 
 <br/>
 
@@ -77,7 +69,7 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 ## Tech Stack
 
-| | |
+| Area | Technologies |
 |:--|:--|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
 | **Web** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) |
@@ -89,7 +81,7 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 ## Education
 
-| | |
+| Program | Year |
 |:--|:--|
 | **IE University** &nbsp;<sub>Madrid</sub><br/>MSc Computer Science & Business Technology<br/><sub>IE High Potential Student Award, IE Asia Pacific Scholarship</sub> | **2027** |
 | **Universitas Indonesia** &nbsp;<sub>Jakarta</sub><br/>BSc Information Systems | **2025** |
