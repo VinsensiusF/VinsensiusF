@@ -45,7 +45,7 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 
 ## Experience
 
-#### Co-Founder & Lead Software Engineer | [Invique](https://invique.co.id/)
+#### Co-Founder & Full-Stack Engineer | [Invique](https://invique.co.id/)
 <sub>JUL 2025 – JAN 2026 &nbsp;|&nbsp; JAKARTA</sub>
 
 - Built the digital wedding invitation platform from zero to commercial launch in **7 months**
