@@ -122,6 +122,16 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 <br/>
 
+## Languages
+
+| Language | Proficiency |
+|:--|:--|
+| 🇮🇩 **Indonesian** | Native |
+| 🇬🇧 **English** | C1, IELTS 8.0 |
+| 🇪🇸 **Spanish** | Working toward B1 |
+
+<br/>
+
 ## Contribution Activity
 
 <p align="center">
@@ -130,10 +140,4 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VinsensiusF/VinsensiusF/output/github-snake.svg"/>
     <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/VinsensiusF/VinsensiusF/output/github-snake.svg"/>
   </picture>
-</p>
-
-<br/>
-
-<p align="center">
-  <sub>Indonesian (native) &nbsp;|&nbsp; English (proficient) &nbsp;|&nbsp; Spanish (basic)</sub>
 </p>
