@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinsensius-ferdinando"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=fora-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid, Spain"/>
   <img src="https://img.shields.io/badge/Open_to-EU_|_US_|_Asia-238636?style=for-the-badge" alt="Open to EU, US, Asia"/>
 </p>
@@ -27,6 +27,9 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
   <a href="https://github.com/VinsensiusF/tablesense"><img src="./card-tablesense.svg" width="49%" alt="TableSense: Offline-First Restaurant POS"/></a>
   <a href="https://github.com/VinsensiusF/complaint-triage-copilot"><img src="./card-complaint.svg" width="49%" alt="Complaint Triage Copilot: Human-in-the-Loop NLP for Banking"/></a>
 </p>
+<p align="center">
+  <a href="https://github.com/VinsensiusF/seelat-case-study"><img src="./card-seelat.svg" width="49%" alt="SEELAT: Combat Sports Platform"/></a>
+</p>
 
 | Project | Engineering Highlight | Result |
 |:--|:--|:--|
@@ -34,6 +37,7 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 | [**AulaELE**](https://github.com/VinsensiusF/aulaele-lingua-llm) | LLM called only for open-ended tasks | Near-zero cost per learner, WCAG 2.1 AA |
 | [**TableSense**](https://github.com/VinsensiusF/tablesense) | Branch-to-HQ sync via transactional outbox | Works offline, 135 tests |
 | [**Complaint Triage Copilot**](https://github.com/VinsensiusF/complaint-triage-copilot) | ML routing, RAG retrieval, LLM judge | 85.8% accuracy, 88% auto-routed |
+| [**SEELAT**](https://github.com/VinsensiusF/seelat-case-study) | Go API, mobile, admin and PWA in one monorepo | Tag-based CI/CD with auto-rollback |
 
 <br/>
 
