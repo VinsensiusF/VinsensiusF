@@ -7,7 +7,7 @@
   <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid, Spain"/>
   <img src="https://img.shields.io/badge/Open_to-EU_|_US_|_Asia-238636?style=for-the-badge" alt="Open to EU, US, Asia"/>
-  <img src="https://komarev.com/ghpvc/?username=VinsensiusF&style=for-the-badge&color=8957e5&label=Profile+views" alt="Profile views"/>
+  <img src="https://api.visitorbadge.io/api/visitors?path=github.com%2FVinsensiusF&label=PROFILE%20VIEWS&labelColor=%23555555&countColor=%238957e5&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <br/>
