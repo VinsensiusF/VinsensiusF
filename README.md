@@ -81,11 +81,13 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 ## Education
 
-| Program | Year |
-|:--|:--|
-| **IE University** &nbsp;<sub>Madrid</sub><br/>MSc Computer Science & Business Technology<br/><sub>IE High Potential Student Award, IE Asia Pacific Scholarship</sub> | **2027** |
-| **Universitas Indonesia** &nbsp;<sub>Jakarta</sub><br/>BSc Information Systems | **2025** |
-| **Bangkit Academy** &nbsp;<sub>Google, GoTo, Traveloka</sub><br/>Cloud Computing path, 500+ hours | **2024** |
+| Institution | Program | Year |
+|:--|:--|:--|
+| **IE University**, Madrid | MSc Computer Science & Business Technology | 2027 |
+| **Universitas Indonesia**, Jakarta | BSc Information Systems | 2025 |
+| **Bangkit Academy** (Google, GoTo, Traveloka) | Cloud Computing Program, 500+ hours | 2024 |
+
+**Awards:** IE High Potential Student Award, IE Asia Pacific Scholarship
 
 <br/>
 
