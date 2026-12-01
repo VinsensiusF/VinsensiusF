@@ -63,7 +63,7 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 
 **Kubernetes Multi-Tenancy** &nbsp;<sub>Universitas Indonesia, 2025</sub><br/>
 Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEEE TPDS** and used as the basis for follow-up PPM-framework studies.
-[HNC trial](https://github.com/K8s-Multitenancy/hierarchical-namespace-controller-trial) &nbsp;|&nbsp; [Workload app](https://github.com/K8s-Multitenancy/app)
+[HNC trial](https://github.com/VinsensiusF/k8s-multitenancy-hnc-trial) &nbsp;|&nbsp; [Workload app](https://github.com/VinsensiusF/k8s-multitenancy-app)
 
 <br/>
 
