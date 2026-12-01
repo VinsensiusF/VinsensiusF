@@ -1,7 +1,6 @@
 <p align="center">
   <img src="./header.svg" width="100%" alt="Vinsensius Ferdinando, Full-Stack Software Engineer, Co-Founder, Applied AI"/>
 </p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/vinsensius-ferdinando"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -9,13 +8,11 @@
   <img src="https://img.shields.io/badge/Open_to-EU_|_US_|_Asia-238636?style=for-the-badge" alt="Open to EU, US, Asia"/>
   <img src="https://api.visitorbadge.io/api/visitors?path=github.com%2FVinsensiusF&label=PROFILE%20VIEWS&labelColor=%23555555&countColor=%238957e5&style=for-the-badge" alt="Profile views"/>
 </p>
-
 <br/>
-
 ## About
-
+ 
 Full-stack software engineer and co-founder with experience delivering **0-to-1 products and enterprise platforms**, from a startup launch to an HR system used across a $3.8B retail group. I combine web architecture, databases and cloud infrastructure with **applied AI and machine learning**, with a growing focus on **cybersecurity and blockchain**.
-
+ 
 <table>
   <tr>
     <td width="33%" valign="top"><b>🎓 Studying</b><br/><sub>MSc Computer Science & Business Technology at IE University, Madrid</sub></td>
@@ -23,11 +20,9 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
     <td width="33%" valign="top"><b>🎯 Looking for</b><br/><sub>Full-Stack and Product Engineering roles in Europe, the US and Asia</sub></td>
   </tr>
 </table>
-
 <br/>
-
 ## Featured Projects
-
+ 
 <p align="center">
   <a href="https://github.com/VinsensiusF/TOKYO"><img src="./card-tokyo.svg" width="49%" alt="TOKYO: Private AI Personal Assistant"/></a>
   <a href="https://github.com/VinsensiusF/aulaele-lingua-llm"><img src="./card-aulaele.svg" width="49%" alt="AulaELE: AI Spanish Learning Platform"/></a>
@@ -41,7 +36,6 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
   <br/>
   <sub>🔒 SEELAT's codebase is private. A code walkthrough is available on request for interviews.</sub>
 </p>
-
 | Project | Engineering Highlight | Result |
 |:--|:--|:--|
 | [**TOKYO**](https://github.com/VinsensiusF/TOKYO) | Local LLM with tool calling for Calendar, Gmail and web | Voice in 3 languages, ~170 tests |
@@ -49,31 +43,26 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 | [**TableSense**](https://github.com/VinsensiusF/tablesense) | Branch-to-HQ sync via transactional outbox | Works offline, 135 tests |
 | [**Complaint Triage Copilot**](https://github.com/VinsensiusF/complaint-triage-copilot) | ML routing, RAG retrieval, LLM judge | 85.8% accuracy, 88% auto-routed |
 | [**SEELAT**](https://github.com/VinsensiusF/seelat-case-study) | Go API, mobile, admin and PWA in one monorepo | Tag-based CI/CD with auto-rollback |
-
+ 
 <br/>
-
 ## Experience
-
+ 
 <p align="center">
   <img src="./experience.svg" width="100%" alt="Experience: Co-Founder and Full-Stack Engineer at Invique (Jul 2025 to Jan 2026); Full-Stack Developer Intern at Erajaya Group (Sep to Dec 2024); Full-Stack Developer at Unimate.id (Jan to Jul 2024)"/>
 </p>
-
 <p align="center">
   <sub><a href="https://invique.co.id/">invique.co.id</a> &nbsp;|&nbsp; <a href="https://career.erajaya.com/">career.erajaya.com</a></sub>
 </p>
-
 <br/>
-
 ## Research
-
+ 
 **Kubernetes Multi-Tenancy** &nbsp;<sub>Universitas Indonesia, 2025</sub><br/>
 Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEEE TPDS** and used as the basis for follow-up PPM-framework studies.<br/>
 <sub><a href="https://github.com/VinsensiusF/k8s-multitenancy-app">Experiments</a> &nbsp;|&nbsp; <a href="https://github.com/VinsensiusF/k8s-multitenancy-hnc-trial">HNC trial</a></sub>
-
+ 
 <br/>
-
 ## Tech Stack
-
+ 
 <table>
   <tr>
     <td width="140"><b>Languages</b></td>
@@ -107,37 +96,26 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
     </td>
   </tr>
 </table>
-
+<p align="center">
+  <img src="./metrics-languages.svg" width="480" alt="Most used programming languages across my repositories"/>
+</p>
 <br/>
-
 ## Education
-
+ 
 | Institution | Program | Year |
 |:--|:--|:--|
 | **IE University**, Madrid | MSc Computer Science & Business Technology | 2027 |
 | **Universitas Indonesia**, Jakarta | BSc Information Systems | 2025 |
 | **Bangkit Academy** (Google, GoTo, Traveloka) | Cloud Computing Program, 500+ hours | 2024 |
-
+ 
 **Awards:** IE High Potential Student Award, IE Asia Pacific Scholarship
-
+ 
 <br/>
-
 ## Languages
-
+ 
 | Language | Proficiency |
 |:--|:--|
 | 🇮🇩 **Indonesian** | Native |
 | 🇬🇧 **English** | C1, IELTS 8.0 |
 | 🇪🇸 **Spanish** | Working toward B1 |
-
-<br/>
-
-## Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VinsensiusF/VinsensiusF/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VinsensiusF/VinsensiusF/output/github-snake.svg"/>
-    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/VinsensiusF/VinsensiusF/output/github-snake.svg"/>
-  </picture>
-</p>
+ 
