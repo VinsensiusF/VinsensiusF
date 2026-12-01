@@ -1,16 +1,152 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Vinsensius Ferdinando 👋</h1>
+<h3 align="center">Full-Stack & Product Engineer · Applied AI · MSc Computer Science & Business Technology @ IE University</h3>
 
-<!--
-**VinsensiusF/VinsensiusF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <!-- TODO: replace the placeholder links below with your own -->
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://YOUR-PORTFOLIO-SITE"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-C60B1E?style=for-the-badge" alt="Madrid"/>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🧭 About me
+
+I build **end-to-end products that put AI where it's actually useful** — with the boring parts (offline sync, auth, tests, cost control, human review) done properly.
+
+- 🎓 **MSc Computer Science & Business Technology** — IE University, Madrid *(expected Jul 2027)*
+- 🎓 **BSc Information Systems** — Universitas Indonesia *(2025)*
+- 💼 **~1.5 years** of professional software engineering experience
+- 🎯 Targeting **Full-Stack / Product Engineer** roles — open to Europe, the US and Asia
+- 🌍 Indonesian · English (C1) · learning Spanish
+
+**How I like to build:** let code handle what must be exact, let AI handle what needs language, and keep a human in the loop for anything that matters.
+
+---
+
+## 🚀 Featured projects
+
+### 🏦 [Complaint Triage Copilot](https://github.com/VinsensiusF/complaint-triage-copilot)
+**AI copilot that routes, researches and drafts replies to bank customer complaints** — built on 19,533 public CFPB complaints.
+
+A 5-step pipeline: TF-IDF + logistic regression routes to 6 product teams → Sentence-BERT + FAISS retrieves similar past cases → an LLM drafts a grounded reply → an LLM judge plus a fixed code rule checks it → **a human approves every send**. LDA topic modelling surfaces 15 complaint themes for managers.
+
+| Metric | Result |
+|---|---|
+| Routing accuracy | **85.8%** (macro-F1 0.85) vs 25.4% baseline |
+| Auto-routed at 0.55 confidence | **88%** of complaints at 90.6% accuracy |
+| Drafts sendable after light edits | **81%** dev / **78%** fresh (human-reviewed) |
+
+`Python` `scikit-learn` `gensim` `FAISS` `Sentence-BERT` `OpenAI API` `Jupyter`
+
+---
+
+### 🍽️ [TableSense](https://github.com/VinsensiusF/tablesense)
+**Offline-first, AI-assisted point of sale for restaurants** — designed around the problems that actually cost restaurants money.
+
+- **Survives internet outages:** each branch runs on SQLite and syncs to HQ PostgreSQL via a transactional outbox with idempotent UUID upserts — no duplicates
+- **Protects margins:** per-sale unit cost, food-cost drift alerts, loss-prevention flags on voids, refunds and short cash drawers
+- **AI assistant (Claude tool use, read-only tools)** answers questions about sales, stock and staff and writes a daily briefing
+- QR table ordering with **QRIS** payments (Midtrans / Xendit), kitchen display, reservations & waitlist, ESC/POS thermal printing, EN / Bahasa Indonesia UI
+- **135 tests** + Playwright E2E · Dockerised with Caddy HTTPS and nightly backups
+
+`Python` `FastAPI` `SQLModel` `PostgreSQL` `SQLite` `HTMX` `Anthropic API` `Docker` `GitHub Actions`
+
+---
+
+### 🇪🇸 [AulaELE — Free Spanish Course with AI Tutor](https://github.com/VinsensiusF/aulaele-lingua-llm)
+**A free, full A1 → DELE A2 Spanish course** with an AI conversation partner, built to keep per-learner cost near zero.
+
+- 21 units, graded stories, 8 AI role-play scenarios, and a timed DELE A2 mock exam with AI marking
+- Spaced repetition, verb conjugator, pronunciation checker and a live multiplayer quiz (Supabase Realtime)
+- **Cost-aware architecture:** only open-ended speaking/writing hits the LLM; everything else runs in the browser, local-first, no account required
+- **WCAG 2.1 AA** accessibility checks in CI across 15 pages, light & dark mode
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `Gemini API` `Vitest` `Playwright` `Vercel`
+
+---
+
+### 🗼 [TOKYO — Private AI Personal Assistant](https://github.com/VinsensiusF/TOKYO)
+**A self-hosted assistant that knows your schedule, reads your inbox and talks back in your language** (English, Indonesian, Spanish) — with your data never leaving your machine.
+
+- Runs a **local LLM** (Qwen 2.5 via Ollama) with tool calling for Google Calendar, Gmail (read-only), weather and web search
+- **Voice in, voice out:** faster-whisper speech-to-text + Piper text-to-speech, with automatic language detection
+- Streamlit web app + Telegram bot · calendar edits require owner confirmation · phishing warnings on email summaries
+- Schedule answers generated by code in **~0.1 s** (no hallucinated times); benchmarked 3B vs 7B models for speed/quality trade-off
+- ~170 offline tests with CI · Docker Compose + Caddy for VPS deployment
+
+`Python` `Ollama` `Qwen 2.5` `faster-whisper` `Piper` `Streamlit` `Telegram Bot API` `Google APIs` `Docker`
+
+<!-- ADD MORE PROJECTS HERE — copy one block above:
+### <emoji> [Project Name](https://github.com/VinsensiusF/REPO)
+**One-line value proposition.**
+- What problem it solves
+- The most interesting technical decision
+- One concrete metric
+`Tech` `Stack`
+---
 -->
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+**Frontend**
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
+
+**Backend & Data**
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"/>
+</p>
+
+**AI / ML**
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+</p>
+
+**DevOps & Testing**
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+</p>
+
+---
+
+## 📈 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VinsensiusF&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VinsensiusF&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center"><i>Always happy to talk about product engineering, applied AI, or building things that work offline. Reach out!</i></p>
