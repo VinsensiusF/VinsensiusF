@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Vinsensius Ferdinando, Full-Stack Software Engineer, Co-Founder, Applied AI"/>
+  <img src="./header.svg" width="100%" alt="Vinsensius Ferdinando, Full-Stack Software Engineer, Co-Founder, Applied AI"/>
 </p>
 
 <p align="center">
@@ -22,12 +22,12 @@ Full-stack software engineer and co-founder with experience delivering **0-to-1 
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/VinsensiusF/TOKYO"><img src="./assets/card-tokyo.svg" width="49%" alt="TOKYO: Private AI Personal Assistant"/></a>
-  <a href="https://github.com/VinsensiusF/aulaele-lingua-llm"><img src="./assets/card-aulaele.svg" width="49%" alt="AulaELE: AI Spanish Learning Platform"/></a>
+  <a href="https://github.com/VinsensiusF/TOKYO"><img src="./card-tokyo.svg" width="49%" alt="TOKYO: Private AI Personal Assistant"/></a>
+  <a href="https://github.com/VinsensiusF/aulaele-lingua-llm"><img src="./card-aulaele.svg" width="49%" alt="AulaELE: AI Spanish Learning Platform"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/VinsensiusF/tablesense"><img src="./assets/card-tablesense.svg" width="49%" alt="TableSense: Offline-First Restaurant POS"/></a>
-  <a href="https://github.com/VinsensiusF/complaint-triage-copilot"><img src="./assets/card-complaint.svg" width="49%" alt="Complaint Triage Copilot: Human-in-the-Loop NLP for Banking"/></a>
+  <a href="https://github.com/VinsensiusF/tablesense"><img src="./card-tablesense.svg" width="49%" alt="TableSense: Offline-First Restaurant POS"/></a>
+  <a href="https://github.com/VinsensiusF/complaint-triage-copilot"><img src="./card-complaint.svg" width="49%" alt="Complaint Triage Copilot: Human-in-the-Loop NLP for Banking"/></a>
 </p>
 
 <details>
