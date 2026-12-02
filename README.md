@@ -76,39 +76,9 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 ## Tech Stack
 
-<table>
-  <tr>
-    <td width="140"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,ts,js,go&theme=dark" alt="Python, Java, TypeScript, JavaScript, Go"/></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="React, Next.js, Tailwind CSS, Vite"/></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,fastapi,express,nodejs&theme=dark" alt="Spring Boot, FastAPI, Express.js, Node.js"/></td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,redis&theme=dark" alt="PostgreSQL, SQLite, Supabase, Redis"/></td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,githubactions,vercel,linux,git&theme=dark" alt="Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel, Linux, Git"/></td>
-  </tr>
-  <tr>
-    <td><b>AI / ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./stack.svg" width="100%" alt="Tech stack. Languages: Python, Java, TypeScript, JavaScript, Go. Frontend: React, Next.js, Tailwind CSS, Vite. Backend: Spring Boot, FastAPI, Express.js, Node.js. Data: PostgreSQL, SQLite, Supabase, Redis. Cloud and DevOps: Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel. AI and ML: scikit-learn, FAISS, OpenAI, Claude, Gemini, Ollama."/>
+</p>
 
 <p align="center">
   <img src="./metrics-languages.svg" width="480" alt="Most used programming languages across my repositories"/>
