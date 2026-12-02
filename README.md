@@ -76,9 +76,59 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 ## Tech Stack
 
-<p align="center">
-  <img src="./stack.svg" width="100%" alt="Tech stack. Languages: Python, Java, TypeScript, JavaScript, Go. Frontend: React, Next.js, Tailwind CSS, Vite. Backend: Spring Boot, FastAPI, Express.js, Node.js. Data: PostgreSQL, SQLite, Supabase, Redis. Cloud and DevOps: Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel. AI and ML: scikit-learn, FAISS, OpenAI, Claude, Gemini, Ollama."/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>Languages</b><br/>
+      <sub>what I write in</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=py,java,ts,js,go&perline=3&theme=dark" alt="Python, Java, TypeScript, JavaScript, Go"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>Frontend</b><br/>
+      <sub>interfaces and apps</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&perline=3&theme=dark" alt="React, Next.js, Tailwind CSS, Vite"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>Backend</b><br/>
+      <sub>APIs and services</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=spring,fastapi,express,nodejs&perline=3&theme=dark" alt="Spring Boot, FastAPI, Express.js, Node.js"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>Data</b><br/>
+      <sub>storage and caching</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,redis&perline=3&theme=dark" alt="PostgreSQL, SQLite, Supabase, Redis"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>Cloud &amp; DevOps</b><br/>
+      <sub>build, ship, run</sub><br/><br/>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,githubactions,vercel,linux&perline=3&theme=dark" alt="Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel, Linux"/>
+      <br/><br/>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <br/>
+      <b>AI / ML</b><br/>
+      <sub>models and retrieval</sub><br/><br/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS"/><br/>
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/><br/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="./metrics-languages.svg" width="480" alt="Most used programming languages across my repositories"/>
