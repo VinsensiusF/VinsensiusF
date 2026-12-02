@@ -78,54 +78,42 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>Languages</b><br/>
-      <sub>what I write in</sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=py,java,ts,js,go&perline=3&theme=dark" alt="Python, Java, TypeScript, JavaScript, Go"/>
-      <br/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>Languages</h4>
+      <img src="https://skillicons.dev/icons?i=py,java,ts,js,go&perline=5&theme=dark" height="44" alt="Python, Java, TypeScript, JavaScript, Go"/>
+      <p><sub>what I write in</sub></p>
     </td>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>Frontend</b><br/>
-      <sub>interfaces and apps</sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&perline=3&theme=dark" alt="React, Next.js, Tailwind CSS, Vite"/>
-      <br/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>Frontend</h4>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&perline=5&theme=dark" height="44" alt="React, Next.js, Tailwind CSS, Vite"/>
+      <p><sub>interfaces and apps</sub></p>
     </td>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>Backend</b><br/>
-      <sub>APIs and services</sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=spring,fastapi,express,nodejs&perline=3&theme=dark" alt="Spring Boot, FastAPI, Express.js, Node.js"/>
-      <br/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>Backend</h4>
+      <img src="https://skillicons.dev/icons?i=spring,fastapi,express,nodejs&perline=5&theme=dark" height="44" alt="Spring Boot, FastAPI, Express.js, Node.js"/>
+      <p><sub>APIs and services</sub></p>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>Data</b><br/>
-      <sub>storage and caching</sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,redis&perline=3&theme=dark" alt="PostgreSQL, SQLite, Supabase, Redis"/>
-      <br/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>Data</h4>
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,redis&perline=5&theme=dark" height="44" alt="PostgreSQL, SQLite, Supabase, Redis"/>
+      <p><sub>storage and caching</sub></p>
     </td>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>Cloud &amp; DevOps</b><br/>
-      <sub>build, ship, run</sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,githubactions,vercel,linux&perline=3&theme=dark" alt="Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel, Linux"/>
-      <br/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>Cloud &amp; DevOps</h4>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,githubactions,vercel&perline=5&theme=dark" height="44" alt="Docker, Kubernetes, Google Cloud, GitHub Actions, Vercel"/>
+      <p><sub>build, ship, run</sub></p>
     </td>
-    <td align="center" valign="top" width="33%">
-      <br/>
-      <b>AI / ML</b><br/>
-      <sub>models and retrieval</sub><br/><br/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS"/><br/>
+    <td align="center" valign="middle" width="33%">
+      <h4>AI / ML</h4>
       <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
-      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/><br/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/><br/>
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-      <br/><br/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS"/>
+      <p><sub>models and retrieval</sub></p>
     </td>
   </tr>
 </table>
