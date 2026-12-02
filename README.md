@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://vinsensiusferdinando.com/"><img src="https://img.shields.io/badge/Portfolio-vinsensiusferdinando.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"/></a>
   <a href="https://www.linkedin.com/in/vinsensius-ferdinando"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:vinsensius@student.ie.edu"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Based_in-Madrid,_Spain-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid, Spain"/>
@@ -143,3 +144,11 @@ Empirical study of tenant isolation approaches in Kubernetes, submitted to **IEE
 | 🇮🇩 **Indonesian** | Native |
 | 🇬🇧 **English** | C1, IELTS 8.0 |
 | 🇪🇸 **Spanish** | Working toward B1 |
+
+<br/>
+
+<p align="center">
+  <b>Want the full story?</b><br/>
+  <sub>Projects, timeline and life off stage, on my portfolio website.</sub><br/><br/>
+  <a href="https://vinsensiusferdinando.com/"><img src="https://img.shields.io/badge/Visit_my_portfolio-vinsensiusferdinando.com-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio at vinsensiusferdinando.com"/></a>
+</p>
